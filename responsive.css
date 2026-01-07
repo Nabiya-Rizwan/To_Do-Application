@@ -1,0 +1,128 @@
+/* ================= LARGE SCREENS 1400px ================= */
+@media (min-width: 1400px) {
+  .half-box {
+    width: 1150px;
+    height: 260px;
+  }
+
+  .circle {
+    width: 60px;
+    height: 60px;
+  }
+
+  .todo-form input {
+    width: 420px;
+  }
+
+  .todo-form button {
+    padding: 10px 18px;
+    font-size: 15px;
+  }
+}
+
+/* ================= DESKTOP 1200px ================= */
+@media (max-width: 1200px) {
+  .half-box {
+    width: 95%;
+    height: 250px;
+  }
+
+  .circle {
+    width: 50px;
+    height: 50px;
+  }
+
+  .todo-form input {
+    width: 380px;
+  }
+}
+
+/* ================= TABLET 992px ================= */
+@media (max-width: 992px) {
+  .half-box {
+    height: 240px;
+    padding: 15px;
+  }
+
+  .circle {
+    width: 42px;
+    height: 42px;
+  }
+
+  .todo-form input {
+    width: 320px;
+    height: 38px;
+  }
+
+  .todo-form button {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
+
+/* ================= SMALL TABLET / LARGE MOBILE 768px ================= */
+@media (max-width: 768px) {
+  .half-box {
+    height: auto;
+    padding: 20px;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .circle {
+    width: 35px;
+    height: 35px;
+  }
+
+  .todo-form input {
+    width: 280px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+}
+
+/* ================= MOBILE 576px ================= */
+@media (max-width: 576px) {
+  .border {
+    margin: 1em;
+  }
+
+  .half-box {
+    padding: 15px;
+    border-radius: 15px;
+  }
+
+  .circle {
+    width: 28px;
+    height: 28px;
+  }
+
+  .todo-form input {
+    width: 100%;
+  }
+
+  .todo-form button {
+    width: auto;
+    padding: 7px 12px;
+    font-size: 12px;
+  }
+
+  h2 {
+    font-size: 16px;
+  }
+}
+
+/* ================= EXTRA SMALL 400px ================= */
+@media (max-width: 400px) {
+  .circle {
+    display: none; 
+  }
+
+  .todo-form button {
+    margin: 4px 2px;
+  }
+}

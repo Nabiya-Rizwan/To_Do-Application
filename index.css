@@ -1,0 +1,205 @@
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Righteous&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* whole application color combination */
+:root {
+    --blue: #5e63b6;
+    --darkblue: #27296d;
+    --purple: #a393eb;
+    --lightpurple: #f5c7f7;
+
+}
+
+/* external font family */
+* {
+    font-family: "Righteous", sans-serif;
+}
+
+body,
+html {
+    height: 100vh;
+    width: 100%;
+    background-color: var(--lightpurple);
+}
+
+/* logo pic width and height set */
+.card {
+    width:100px;
+    height: 50px;
+    display: flex;
+    /* border: solid var(--blue); */
+    /* border-radius:0px 10px; */
+    justify-content: center;
+    overflow: hidden;
+    
+}
+
+/* logo set */
+.pic img {
+    width: 80%;
+    display: flex;
+    height: 101vh;
+    object-fit: cover;
+    overflow: hidden;
+    
+    
+}
+
+/* maine background set  */
+.border {
+    margin: 3.5em;
+    padding: 5px;
+    background: var(--lightblue);
+    
+    border-radius: 8px;
+
+    align-items: center;
+}
+.main{
+    color: var(--blue);
+}
+
+/* width and height set */
+.name {
+    color: var(--blue);
+    padding-top:2px ;
+    
+}
+
+h2 {
+    margin-left: 30px;
+    /* padding-left: ; */
+     text-align: center;
+    padding-bottom: 10px;
+
+}
+
+
+
+
+.logo{
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* input area box */
+.half-box {
+
+    width: 1150px;
+    height: 250px;
+    /* padding-left: 150px; */
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, white 25%, #5e63b6 35%);
+    border-radius: 20px;
+    position: relative;
+}
+
+/* Common circle style */
+.circle {
+
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    position: absolute;
+    background: var(--purple);
+    backdrop-filter: blur(2px);
+    animation: pulse 2s infinite ease-in-out;
+
+}
+
+
+/*   har circle ki  positions */
+.c1 {
+    top: 20px;
+    left: 20px;
+}
+
+.c2 {
+    bottom: 20px;
+    right: 30px;
+}
+
+.c3 {
+    top: 80px;
+    right: 80px;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+
+/* Page ko center karne ke liye */
+.container {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* Form width/height */
+.todo-form {
+
+    padding-top: 20px;
+
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Input styling */
+.todo-form input {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+/* enter task  Button styling */
+.todo-form button {
+
+    
+ padding: 8px 16px;       
+  margin: 5px;             
+  font-size: 14px;
+  border: none;            
+  border-radius: 8px;      
+  background-color: #6c5ce7; 
+  color: white;            
+  cursor: pointer;
+  transition: 0.3s;    
+    
+
+}
+
+
+/* hover effect hover pa transition apply hona  */
+.todo-form button:hover {
+background-color: #341f97; 
+  transform: scale(1.05); 
+    
+
+} 
